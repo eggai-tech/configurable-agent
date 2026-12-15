@@ -23,7 +23,7 @@
   "files": [
     "dist"
   ],
-  "packageManager": "pnpm@11.1.2",
+  "packageManager": "pnpm@11.11.0",
   "engines": {
     "node": ">=22.12"
   },
@@ -50,19 +50,19 @@
     "@ai-sdk/openai-compatible": "^3.0.7",
     "@ai-sdk/otel": "^1.0.19",
     "@ai-sdk/provider": "4.0.3",
-    "@azure/identity": "^4.14.0",
-    "@hono/node-server": "^2.0.8",
+    "@azure/identity": "^4.14.1",
+    "@hono/node-server": "^2.1.12",
     "@opentelemetry/api": "^1.9.1",
-    "@opentelemetry/auto-instrumentations-node": "^0.78.0",
+    "@opentelemetry/auto-instrumentations-node": "^0.80.0",
     "@opentelemetry/resources": "^2.9.0",
-    "@opentelemetry/sdk-node": "^0.220.0",
+    "@opentelemetry/sdk-node": "^0.222.0",
     "@opentelemetry/semantic-conventions": "^1.43.0",
     "ai": "^7.0.19",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "commander": "^15.0.0",
-    "handlebars": "^4.7.9",
-    "hono": "^4.12.28",
+    "handlebars": "^4.7.10",
+    "hono": "^4.13.27",
     "pino": "^10.3.1",
     "yaml": "^2.9.0",
     "zod": "^4.4.3"
