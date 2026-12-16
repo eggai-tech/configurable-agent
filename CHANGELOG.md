@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.5] - 2026-12-16
+
 ### Security
 - Dependencies flagged by Microsoft Defender container scans upgraded: handlebars 4.7.10,
   systeminformation 5.33.34, fast-uri 3.1.9, brace-expansion 2.1.8, cross-spawn 7.1.2,
