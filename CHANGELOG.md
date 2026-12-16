@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+- Dependencies flagged by Microsoft Defender container scans upgraded: handlebars 4.7.10,
+  systeminformation 5.33.34, fast-uri 3.1.9, brace-expansion 2.1.8, cross-spawn 7.1.2,
+  protobufjs 7.6.6, hono 4.13.27, @hono/node-server 2.1.12, @grpc/grpc-js 1.14.7,
+  @azure/msal-node 7.2.4 (via @azure/identity 4.14.1), and the OpenTelemetry
+  instrumentations (auto-instrumentations-node ^0.80.0 with sdk-node ^0.222.0)
+- pnpm 11.1.2 → 11.11.0 (`packageManager` and the image's corepack lines)
+- The runtime image upgrades its Debian packages at build time and no longer ships the
+  bundled npm (unused at runtime; it carried the flagged tar, pacote, sigstore, ip-address
+  and undici). Known leftovers: glob 10/minimatch 9 under the otel GCP resource detector —
+  no fix inside the otel 2.x line
+
 ## [0.3.4] - 2026-11-18
 
 ### Changed
