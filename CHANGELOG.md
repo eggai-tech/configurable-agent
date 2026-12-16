@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.6] - 2026-12-16
+
 ### Security
 - The runtime image no longer ships corepack and the pnpm dist it caches under
   `/root/.cache/node` (unused at runtime; pnpm's dist vendors tar 7.5.19 and undici 6.27.0,
