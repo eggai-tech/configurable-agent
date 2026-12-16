@@ -38,7 +38,11 @@ RUN --mount=type=cache,id=pnpm,target=/root/.local/share/pnpm/store \
     pnpm install --frozen-lockfile --prod --ignore-scripts
 # The bundled npm is never used at runtime (plain `node` CMD; installs above run through pnpm),
 # but ships tar, pacote, sigstore, ip-address and undici into every vulnerability scan: drop it.
-RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx
+# Same for corepack and the pnpm dist it caches under /root/.cache/node: pnpm's dist vendors its
+# own tar and undici copies, which scanners flag; neither is needed once the install above ran.
+RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx \
+    /usr/local/lib/node_modules/corepack /usr/local/bin/corepack /usr/local/bin/pnpm /usr/local/bin/pnpx \
+    /root/.cache/node
 COPY --from=build /app/dist ./dist
 USER node
 EXPOSE 3000
