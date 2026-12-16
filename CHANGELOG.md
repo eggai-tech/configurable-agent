@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+- The runtime image no longer ships corepack and the pnpm dist it caches under
+  `/root/.cache/node` (unused at runtime; pnpm's dist vendors tar 7.5.19 and undici 6.27.0,
+  which Defender flags on every image)
+- gaxios overridden to ^8 (pnpm override), which drops rimraf → glob 10 → minimatch 9 from
+  the tree — the 0.3.5 "known leftovers" are gone; the GCP resource detector (dead code on
+  Azure) still loads and resolves cleanly off-GCP with gaxios 8
+
 ## [0.3.5] - 2026-12-16
 
 ### Security
