@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.7] - 2026-12-17
+
 ### Security
 - semver overridden to >=7.8.6 (pnpm override) — 7.8.5 reaches the production tree via
   jsonwebtoken and make-dir and is flagged by the Defender scan (CVE-2026-137201)
